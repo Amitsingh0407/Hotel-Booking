@@ -1,0 +1,102 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--space-7);
+  align-items: start;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.contact-info__item {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  transition: box-shadow var(--transition-base);
+}
+
+.contact-info__item:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-info__item span {
+  font-size: 1.4rem;
+}
+
+.contact-info__item h4 {
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.contact-info__item p {
+  font-size: 0.86rem;
+  color: var(--color-text-soft);
+}
+
+.contact-form {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.contact-form__field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.contact-form__field input,
+.contact-form__field textarea {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.92rem;
+  background: var(--color-surface-soft);
+  transition: border-color var(--transition-fast);
+  resize: vertical;
+}
+
+.contact-form__field input:focus,
+.contact-form__field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary-light);
+}
+
+.contact-form__error {
+  font-size: 0.78rem;
+  color: var(--color-danger);
+}
+
+.contact-form__success {
+  background: rgba(46, 158, 91, 0.1);
+  color: #1f7a45;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  animation: fadeInUp var(--transition-base) both;
+}
+
+@media (max-width: 860px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}

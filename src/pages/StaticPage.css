@@ -1,0 +1,70 @@
+.static-hero {
+  background: var(--gradient-hero);
+  color: var(--color-text-invert);
+  padding: var(--space-8) 0 var(--space-7);
+  text-align: center;
+  animation: fadeIn var(--transition-slow) both;
+}
+
+.static-hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: var(--space-3) 0 var(--space-4);
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.static-hero p {
+  color: rgba(245, 247, 250, 0.78);
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.static-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.static-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.static-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.static-card__icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-3);
+}
+
+.static-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: var(--space-2);
+}
+
+.static-card p {
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.about-story p {
+  max-width: 720px;
+  margin: 0 auto var(--space-4);
+  color: var(--color-text-soft);
+  line-height: 1.8;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .static-grid {
+    grid-template-columns: 1fr;
+  }
+}

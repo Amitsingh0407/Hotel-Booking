@@ -1,0 +1,43 @@
+.rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  padding: 4px 10px;
+  line-height: 1;
+}
+
+.rating-badge--sm {
+  font-size: 0.75rem;
+  padding: 3px 8px;
+}
+
+.rating-badge--md {
+  font-size: 0.85rem;
+}
+
+.rating-badge--lg {
+  font-size: 1rem;
+  padding: 6px 14px;
+}
+
+.rating-badge--excellent {
+  background: rgba(46, 158, 91, 0.14);
+  color: #1f7a45;
+}
+
+.rating-badge--good {
+  background: rgba(212, 162, 76, 0.16);
+  color: #a3782c;
+}
+
+.rating-badge--average {
+  background: rgba(212, 162, 76, 0.12);
+  color: #8a6221;
+}
+
+.rating-badge--low {
+  background: rgba(214, 69, 69, 0.12);
+  color: #b03636;
+}
